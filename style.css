@@ -1,0 +1,105 @@
+/* Reset */
+*{margin:0; padding:0; box-sizing:border-box; font-family:"Segoe UI",sans-serif; scroll-behavior:smooth;}
+body{line-height:1.6;}
+
+/* Navbar */
+header{background:#222; color:#fff; padding:1rem; position:sticky; top:0; z-index:100;}
+nav{display:flex; justify-content:space-between; align-items:center;}
+nav ul{display:flex; list-style:none;}
+nav ul li{margin-left:20px;}
+nav a{color:#fff; text-decoration:none; font-weight:bold;}
+nav a.active, nav a:hover{border-bottom:2px solid #fff;}
+
+/* Section Titles */
+section h2{text-align:center; font-size:2.2rem; margin-bottom:2rem; color:#333;}
+
+/* Home Section */
+.home-section{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:center;
+  height:80vh;
+  background: linear-gradient(135deg,#ffecd2,#fcb69f);
+  text-align:center;
+  gap:2rem;
+  padding:2rem;
+}
+.home-content{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:2rem;}
+.home-text{max-width:500px;}
+.home-img img{
+  width:250px;
+  height:250px;
+  object-fit:cover;
+  border-radius:10px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+.start-photo {
+  display: block;
+  width: 300px;       /* adjust size */
+  height: 300px;      /* square shape */
+  object-fit: cover;
+  border-radius: 10px; /* slightly rounded corners */
+  margin: 20px auto;   /* center horizontally with some top/bottom spacing */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+/* About Section */
+.about-section{padding:4rem 2rem; background:#e0f7fa; border-radius:15px; margin:2rem auto; max-width:1000px; opacity:0; transform:translateY(50px); transition:1s;}
+.about-content{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:2rem;}
+.about-text{flex:1; min-width:250px; color:#333;}
+.about-img img{width:200px; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.2);}
+.skills{text-align:center; margin-top:2rem;}
+.skills span{background: linear-gradient(135deg,#4facfe,#00f2fe); color:white; padding:8px 15px; margin:5px; border-radius:20px; display:inline-block; font-weight:bold; transition:0.3s;}
+.skills span:hover{transform:scale(1.1);}
+
+/* Projects Section */
+.projects-section{padding:4rem 2rem; background:#fff8e7; margin:2rem auto; max-width:1200px; border-radius:15px; opacity:0; transform:translateY(50px); transition:1s;}
+.cards{display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+.card{background:white; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1); padding:1.5rem; width:300px; text-align:center; opacity:0; transform:translateY(50px); transition:1s;}
+.card img{width:100%; border-radius:10px; margin-bottom:10px;}
+
+/* Experience Section */
+.experience-section{padding:4rem 2rem; background:#f0e7ff; border-radius:15px; margin:2rem auto; max-width:1000px; opacity:0; transform:translateY(50px); transition:1s;}
+.experience-cards{display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+.exp-card{background:white; border-radius:15px; padding:1.5rem; width:300px; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.1); opacity:0; transform:translateY(50px); transition:1s;}
+.exp-card span{display:block; font-size:0.9rem; color:#777; margin-bottom:10px;}
+
+/* Contact Section */
+.contact-section{display:flex; flex-direction:column; align-items:center; justify-content:center; background:#ffecd2; padding:4rem 2rem; border-radius:15px; margin:2rem auto; max-width:600px; text-align:center; opacity:0; transform:translateY(50px); transition:1s;}
+.contact-form{display:flex; flex-direction:column; width:100%;}
+.contact-form input,
+.contact-form textarea{padding:12px 15px; margin-bottom:15px; border-radius:8px; border:1px solid #ccc; font-size:1rem; resize:none;}
+.contact-form input:focus,
+.contact-form textarea:focus{outline:none; border-color:#4facfe; box-shadow:0 0 5px rgba(79,172,254,0.5);}
+.contact-form button{background: linear-gradient(135deg,#4facfe,#00f2fe); color:white; padding:12px 20px; border:none; border-radius:8px; font-size:1rem; cursor:pointer; transition:0.3s;}
+.contact-form button:hover{background: linear-gradient(135deg,#00f2fe,#4facfe); transform:scale(1.05);}
+.contact-info{
+  margin-top: 20px;
+  text-align: center;
+  font-size: 1rem;
+  color: #333;
+}
+
+.contact-info a{
+  color: #4facfe;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.contact-info a:hover{
+  color: #00f2fe;
+  text-decoration: underline;
+}
+
+
+/* Buttons everywhere */
+.btn{display:inline-block; text-decoration:none;}
+
+/* Footer */
+footer{background:#222; color:#fff; text-align:center; padding:1rem; margin-top:2rem; border-radius:10px;}
+
+/* Animation Class */
+.visible{opacity:1 !important; transform:translateY(0) !important;}
